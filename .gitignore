@@ -21,6 +21,7 @@ id_ed25519.pub
 Thumbs.db
 *~
 *.swp
+.venv/
 
 # Temporary
 *.log
